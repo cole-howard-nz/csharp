@@ -2,6 +2,7 @@
   <Project Path="GameApi/GameApi.csproj" />
   <Project Path="LibraryApi/LibraryApi.csproj" />
   <Project Path="playground/playground.csproj" />
+  <Project Path="RecipeApi/RecipeApi.csproj" />
   <Project Path="TicketApi/TicketApi.csproj" />
   <Project Path="VideoGameCharacterApi/VideoGameCharacterApi.csproj" />
   <Project Path="WebApi/WebApi.csproj" />
